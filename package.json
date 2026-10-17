@@ -1,0 +1,24 @@
+{
+  "name": "artclass",
+  "version": "4.0.0",
+  "description": "More than just a game site",
+  "type": "module",
+  "engines": {
+    "npm": "latest",
+    "node": "24.x"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "dependencies": {
+    "@titaniumnetwork-dev/ultraviolet": "latest",
+    "@tomphttp/bare-server-node": "latest",
+    "@vercel/analytics": "latest",
+    "express": "latest"
+  },
+  "devDependencies": {
+    "eslint": "latest",
+    "prettier": "latest"
+  }
+}
