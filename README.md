@@ -1,6 +1,6 @@
 <div align="center">
   <img src="public/assets/images/icon.png" alt="Art Class Logo" width="150" />
-  <h1>🎨 Art Class v4 LTS</h1>
+  <h1>© Cypher-Proxy v4 LTS</h1>
   
   <p>
     <b>A Long Term Support fork of the original Art Class v4</b><br>
